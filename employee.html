@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Application</title>
+    <link rel="stylesheet" href="../loginpages/style.css">
+</head>
+
+<body>
+
+    <!-- main box -->
+    <div id="employee-application-main-box">
+
+        <!-- lest form side -->
+        <div id="employee-application-left-side">
+
+            <div id="employee-application-form-box">
+
+                <h1 id="employee-application-heading">
+                    Job Application
+                </h1>
+
+                <p id="employee-application-subtitle">
+                    Apply for a position in your preferred Masjid
+                </p>
+
+                <form id="employee-application-form" action="index.html">
+
+                    <!-- personal info -->
+                    <div id="employee-personal-information-section">
+
+                        <h2 id="employee-personal-information-heading">
+                            Personal Information
+                        </h2>
+                        <label id="employee-name-label" for="employee-name-input">
+                            Full Name:
+                        </label>
+                        <input type="text" id="employee-name-input" name="fullName" placeholder="Enter your full name">
+                        <label id="employee-cnic-label" for="employee-cnic-input">
+                            CNIC: 
+                        </label>
+                        <input type="text" id="employee-cnic-input" name="cnic" placeholder="XXXXX-XXXXXXX-X" >
+                        <label id="employee-phone-label" for="employee-phone-input">
+                            Phone Number:
+                        </label>
+                        <input type="tel" id="employee-phone-input" name="phone" placeholder="03XXXXXXXXX" >
+                        <label id="employee-email-label" for="employee-email-input">
+                            Email Address:
+                        </label>
+
+                        <input type="email" id="employee-email-input" name="email" placeholder="example@email.com">
+                    </div>
+                    <!-- Job Info -->
+                    <div id="employee-job-information-section">
+
+                        <h2 id="employee-job-information-heading">
+                            Job Information
+                        </h2>
+                        <label id="employee-masjid-label" for="employee-masjid-select">
+                            Select Masjid:
+                        </label>
+                        <select id="employee-masjid-select" name="masjid">
+                            <option value="">Choose Masjid</option>
+                            <option value="masjid1">Masjid Al-Noor</option>
+                            <option value="masjid2">Jamia Masjid</option>
+                            <option value="masjid3">Masjid Usman</option>
+                        </select>
+
+                        <label id="employee-post-label" for="employee-post-select">
+                            Applying For:
+                        </label>
+
+                        <select id="employee-post-select" name="jobPosition">
+                            <option value="">Select Position</option>
+                            <option value="imam">Imam</option>
+                            <option value="muazzin">Muazzin</option>
+                            <option value="teacher">Madrassa Teacher</option>
+                            <option value="cleaner">Cleaner</option>
+                            <option value="security">Security Guard</option>
+                            <option value="admin">Administrative Staff</option>
+                            <option value="other">Other</option>
+                        </select>
+
+                        <label id="employee-qualification-label" for="employee-qualification-input">
+                            Qualification:
+                        </label>
+
+                        <input type="text" id="employee-qualification-input" name="qualification"
+                            placeholder="Enter your qualification" >
+
+                        <label id="employee-experience-label" for="employee-experience-select">
+                            Experience:
+                        </label>
+
+                        <select id="employee-experience-select" name="experience">
+                            <option value="">Select Experience</option>
+                            <option value="none">No Experience</option>
+                            <option value="1-2">1–2 Years</option>
+                            <option value="3-5">3–5 Years</option>
+                            <option value="5plus">5+ Years</option>
+                        </select>
+                        <label id="employee-availability-label" for="employee-availability-select">
+                            Availability:
+                        </label>
+                        <select id="employee-availability-select" name="availability">
+                            <option value="">Select Availability</option>
+                            <option value="fullTime">Full Time</option>
+                            <option value="partTime">Part Time</option>
+                            <option value="weekends">Weekends</option>
+                        </select>
+                    </div>
+
+                    <!-- addional Info -->
+                    <div id="employee-additional-information-section">
+
+                        <h2 id="employee-additional-information-heading">
+                            Additional Information
+                        </h2>
+                        <label id="employee-message-label" for="employee-message-input">
+                            Short Introduction
+                        </label>
+                        <textarea id="employee-message-input" name="introduction"
+                            placeholder="Tell us briefly about yourself..."></textarea>
+                    </div>
+
+
+                    <!-- declartion-->
+                    <div id="employee-application-declaration">
+
+                        <input type="checkbox" id="employee-declaration-checkbox" name="declaration">
+
+                        <label id="employee-declaration-label" for="employee-declaration-checkbox">
+                            I confirm that the information provided is correct.
+                        </label>
+                    </div>
+
+                    <!-- buttons -->
+                    <div id="employee-application-buttons">
+
+                        <button type="reset" id="employee-application-reset-button">
+                            Clear
+                        </button>
+
+                        <button type="submit" id="employee-application-submit-button" onclick="return employee_application_form()">
+                            Submit Application
+                        </button>
+
+                    </div>
+
+                    <p id="employee-application-status-message">
+                        Your application will be reviewed by the Masjid administration.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!--right side image  -->
+        <div id="employee-application-right-side">
+
+            <div id="employee-application-welcome-content">
+
+                <h1 id="employee-application-arabic-text">
+                    بِسْمِ اللَّهِ
+                </h1>
+                <h2 id="employee-application-welcome-heading">
+                    Serve the Masjid
+                </h2>
+                <p id="employee-application-welcome-text">
+                    Join our community and serve through your skills,
+                    dedication and sincerity.
+                </p>
+                <p id="employee-application-urdu-text">
+                    مسجد کی خدمت،
+                    ایک عظیم سعادت
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+<script src="Sciript.js"></script>
+</body>
+
+</html>

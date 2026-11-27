@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masjid Registration</title>
+    <link rel="stylesheet" href="../loginpages/style.css">
+</head>
+
+<body>
+
+    <!-- mainn -->
+    <div id="masjid-registration-main-box">
+
+        <!-- left side -->
+        <div id="masjid-registration-left-side">
+
+            <div id="masjid-registration-form-box">
+
+                <h1 id="masjid-registration-heading">Masjid Registration</h1>
+
+                <p id="masjid-registration-subtitle">
+                    Register your Masjid for official verification
+                </p>
+
+                <form id="masjid-registration-form">
+
+                    <!-- basic info -->
+                    <div id="masjid-basic-information-section">
+
+                        <h2 id="masjid-basic-information-heading">
+                            01. Basic Information
+                        </h2>
+
+                        <label id="masjid-name-label" for="masjid-name-input">
+                            Masjid Name *
+                        </label>
+
+                        <input type="text" id="masjid-name-input" name="masjidName" placeholder="Enter Masjid name"
+                             >
+
+                        <label id="masjid-registration-type-label" for="masjid-registration-type-select">
+                            Registration Type *
+                        </label>
+
+                        <select id="masjid-registration-type-select" name="registrationType">
+
+                            <option value="">Select Registration Type</option>
+                            <option value="new">New Registration</option>
+                            <option value="existing">Existing Masjid</option>
+
+                        </select>
+
+                        <label id="masjid-type-label" for="masjid-type-select">
+                            Masjid Type *
+                        </label>
+
+                        <select id="masjid-type-select" name="masjidType" >
+
+                            <option value="">Select Masjid Type</option>
+                            <option value="jamia">Jamia Masjid</option>
+                            <option value="local">Local Masjid</option>
+                            <option value="community">Community Masjid</option>
+                            <option value="eidgah">Eidgah</option>
+                            <option value="other">Other</option>
+
+                        </select>
+
+                    </div>
+                    <!--2 location -->
+                    <div id="masjid-location-section">
+
+                        <h2 id="masjid-location-heading">
+                            02. Location Details
+                        </h2>
+
+                        <label id="masjid-country-label" for="masjid-country-input">
+                            Country *
+                        </label>
+
+                        <input type="text" id="masjid-country-input" name="country" value="Pakistan" >
+
+                        <label id="masjid-province-label" for="masjid-province-select">
+                            Province *
+                        </label>
+
+                        <select id="masjid-province-select" name="province" >
+
+                            <option value="">Select Province</option>
+                            <option value="punjab">Punjab</option>
+                            <option value="sindh">Sindh</option>
+                            <option value="kpk">Khyber Pakhtunkhwa</option>
+                            <option value="balochistan">Balochistan</option>
+                            <option value="gilgit">Gilgit-Baltistan</option>
+                            <option value="ajk">Azad Kashmir</option>
+
+                        </select>
+
+                        <label id="masjid-city-label" for="masjid-city-input">
+                            City *
+                        </label>
+
+                        <input type="text" id="masjid-city-input" name="city" placeholder="Enter city" >
+
+                        <label id="masjid-district-label" for="masjid-district-input">
+                            District *
+                        </label>
+
+                        <input type="text" id="masjid-district-input" name="district" placeholder="Enter district"
+                            required>
+
+                        <label id="masjid-area-label" for="masjid-area-input">
+                            Area / Town *
+                        </label>
+
+                        <input type="text" id="masjid-area-input" name="area" placeholder="Enter area or town" >
+
+                        <label id="masjid-street-address-label" for="masjid-street-address-input">
+                            Complete Address *
+                        </label>
+
+                        <textarea id="masjid-street-address-input" name="completeAddress"
+                            placeholder="Street, block, nearby landmark..." ></textarea>
+
+                        <label id="masjid-location-type-label" for="masjid-location-type-select">
+                            Location Type *
+                        </label>
+
+                        <select id="masjid-location-type-select" name="locationType" >
+
+                            <option value="">Select Location Type</option>
+                            <option value="urban">Urban / City</option>
+                            <option value="rural">Rural / Village</option>
+                            <option value="residential">Residential Area</option>
+                            <option value="commercial">Commercial Area</option>
+
+                        </select>
+
+
+
+                    </div>
+
+
+                    <!-- 3 land capistay -->
+                    <div id="masjid-land-details-section">
+
+                        <h2 id="masjid-land-details-heading">
+                            03. Land & Capacity
+                        </h2>
+
+                        <label id="masjid-total-land-label" for="masjid-total-land-input">
+                            Total Land Area *
+                        </label>
+
+                        <input type="number" id="masjid-total-land-input" name="totalLandArea"
+                            placeholder="Total land area" >
+
+                        <label id="masjid-land-unit-label" for="masjid-land-unit-select">
+                            Area Unit *
+                        </label>
+
+                        <select id="masjid-land-unit-select" name="landUnit" >
+
+                            <option value="">Select Unit</option>
+                            <option value="marla">Marla</option>
+                            <option value="kanal">Kanal</option>
+                            <option value="squareFeet">Square Feet</option>
+                            <option value="squareMeters">Square Meters</option>
+
+                        </select>
+
+                        <label id="masjid-covered-area-label" for="masjid-covered-area-input">
+                            Covered Area
+                        </label>
+
+                        <input type="number" id="masjid-covered-area-input" name="coveredArea"
+                            placeholder="Covered area">
+
+                        <label id="masjid-capacity-label" for="masjid-capacity-input">
+                            Maximum Capacity *
+                        </label>
+
+                        <input type="number" id="masjid-capacity-input" name="capacity"
+                            placeholder="Number of worshippers" >
+
+                        <label id="masjid-floor-count-label" for="masjid-floor-count-input">
+                            Number of Floors
+                        </label>
+
+                        <input type="number" id="masjid-floor-count-input" name="floorCount"
+                            placeholder="Number of floors" >
+
+                    </div>
+
+
+                    <!-- 4 consturction -->
+                    <div id="masjid-construction-section">
+
+                        <h2 id="masjid-construction-heading">
+                            04. Construction Details
+                        </h2>
+
+                        <label id="masjid-construction-status-label" for="masjid-construction-status-select">
+                            Construction Status *
+                        </label>
+
+                        <select id="masjid-construction-status-select" name="constructionStatus" >
+
+                            <option value="">Select Status</option>
+                            <option value="completed">Completed</option>
+                            <option value="underConstruction">
+                                Under Construction
+                            </option>
+                            <option value="planned">Planned</option>
+                            <option value="renovation">Under Renovation</option>
+
+                        </select>
+
+                        <label id="masjid-construction-year-label" for="masjid-construction-year-input">
+                            Construction Year
+                        </label>
+
+                        <input type="number" id="masjid-construction-year-input" name="constructionYear"
+                            placeholder="Year" min="1900" max="2100">
+
+                        <label id="masjid-construction-description-label" for="masjid-construction-description-input">
+                            Construction Details
+                        </label>
+
+                        <textarea id="masjid-construction-description-input" name="constructionDetails"
+                            placeholder="Describe current construction or renovation work..."></textarea>
+
+                    </div>
+
+
+                    <!-- 6 contatc -->
+                    <div id="masjid-contact-section">
+
+                        <h2 id="masjid-contact-heading">
+                            05. Contact Information
+                        </h2>
+
+                        <label id="masjid-contact-person-label" for="masjid-contact-person-input">
+                            Contact Person *
+                        </label>
+
+                        <input type="text" id="masjid-contact-person-input" name="contactPerson"
+                            placeholder="Name of contact person" >
+
+                        <label id="masjid-phone-label" for="masjid-phone-input">
+                            Contact Number *
+                        </label>
+
+                        <input type="tel" id="masjid-phone-input" name="phone" placeholder="03XXXXXXXXX">
+
+                        <label id="masjid-email-label" for="masjid-email-input">
+                            Email Address
+                        </label>
+
+                        <input type="email" id="masjid-email-input" name="email" placeholder="example@email.com">
+
+                    </div>
+
+
+                    <!-- 7 imaam details -->
+                    <div id="masjid-imam-section">
+
+                        <h2 id="masjid-imam-heading">
+                            06. Imam Information
+                        </h2>
+
+                        <label id="masjid-imam-name-label" for="masjid-imam-name-input">
+                            Imam Name *
+                        </label>
+
+                        <input type="text" id="masjid-imam-name-input" name="imamName" placeholder="Full name of Imam"
+                            >
+
+                        <label id="masjid-imam-phone-label" for="masjid-imam-phone-input">
+                            Imam Contact Number
+                        </label>
+
+                        <input type="tel" id="masjid-imam-phone-input" name="imamPhone"
+                            placeholder="Imam mobile number">
+
+                        <label id="masjid-imam-qualification-label" for="masjid-imam-qualification-input">
+                            Imam Qualification
+                        </label>
+
+                        <input type="text" id="masjid-imam-qualification-input" name="imamQualification"
+                            placeholder="Religious qualification">
+
+                    </div>
+
+
+
+
+
+                    <!-- DECLARATION -->
+                    <div id="masjid-registration-declaration">
+
+                        <input type="checkbox" id="masjid-declaration-checkbox" name="declaration">
+
+                        <label id="masjid-declaration-label" for="masjid-declaration-checkbox">
+
+                            I confirm that the information provided
+                            above is correct.
+
+                        </label>
+
+                    </div>
+
+
+                    <!-- button -->
+                    <div id="masjid-registration-buttons">
+
+                        <button type="reset" id="masjid-registration-reset-button">
+
+                            Clear Form
+
+                        </button>
+
+                        <button type="submit" id="masjid-registration-submit-button" onclick="return masjidReg()">
+
+                            Submit Registration
+
+                        </button>
+
+                    </div>
+
+
+                </form>
+
+            </div>
+
+        </div>
+
+
+        <!-- right image -->
+        <div id="masjid-registration-right-panel">
+
+            <div id="masjid-registration-welcome-content">
+
+                <h1 id="masjid-registration-arabic-text">
+                    بِسْمِ اللَّهِ
+                </h1>
+
+                <h2 id="masjid-registration-welcome-heading">
+                    Register Your Masjid
+                </h2>
+
+                <p id="masjid-registration-welcome-text">
+
+                    Through mosques we rise,
+                    through goodness we unite.
+
+                </p>
+
+                <p id="masjid-registration-urdu-text">
+
+                    مسجدیں ہماری پہچان،
+                    اتحاد ہماری طاقت
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="Sciript.js"></script>
+</body>
+
+</html>

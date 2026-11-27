@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="Style.css">
+</head>
+
+<body>
+
+
+    <div class="parent">
+
+        <div id="Head">
+            <h2>🕌 Masjid Management</h2>
+        </div>
+
+        <div id="m1">
+            <a href="adminLogin.html">Masjid</a>
+        </div>
+        <div id="m2">Imam & Staff</div>
+        <div id="m3">Events & Activities</div>
+        <div id="m4">Donations</div>
+        <div id="m5">Construction projects</div>
+        <div id="m6">Suggestions</div>
+        <div id="m7">Reports</div>
+        <div id="m8">Settings</div>
+        <div id="m9">Logout</div>
+
+    </div>
+
+
+    <!-- RIGHT SIDE -->
+
+    <div class="right">
+
+
+        <!-- NAVBAR -->
+
+        <div id="nav">
+
+            <div class="nav-left">
+
+                <button id="menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <div>
+                    <h2>Admin Dashboard</h2>
+                    <p>Manage Masjids, Events and More</p>
+                </div>
+
+            </div>
+
+
+            <div class="nav-right">
+
+                <div class="notification">
+                    <i class="fa-solid fa-bell"></i>
+                    <span>3</span>
+                </div>
+
+                <div class="admin-profile">
+                    <i class="fa-solid fa-circle-user"></i>
+                    <span>Admin</span>
+                    <i class="fa-solid fa-chevron-down"></i>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- WELCOME BANNER -->
+
+        <div class="content">
+
+            <h1>Welcome, Administrator!</h1>
+
+            <p>Manage all Masjids in your city.</p>
+
+        </div>
+
+
+        <!-- STATISTICS CARDS -->
+
+        <div class="stats">
+
+            <div id="Total" class="stat-card">
+
+                <i class="fa-solid fa-mosque"></i>
+
+                <div class="card-info">
+                    <h3>Total Mosques</h3>
+                    <h1>20</h1>
+                </div>
+
+            </div>
+
+
+            <div id="events" class="stat-card">
+
+                <i class="fa-solid fa-calendar-days"></i>
+
+                <div class="card-info">
+                    <h3>Upcoming Events</h3>
+                    <h1>18</h1>
+                </div>
+
+            </div>
+
+
+            <div id="don" class="stat-card">
+
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+
+                <div class="card-info">
+                    <h3>Total Donation</h3>
+                    <h1>120000</h1>
+                </div>
+
+            </div>
+
+
+            <div id="pro" class="stat-card">
+
+                <i class="fa-solid fa-building"></i>
+
+                <div class="card-info">
+                    <h3>Ongoing Projects</h3>
+                    <h1>3</h1>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FIRST BOTTOM ROW -->
+
+        <div class="dashboard-bottom">
+
+
+            <!-- RECENT REGISTRATIONS -->
+
+            <div class="registrations">
+
+                <div class="section-heading">
+
+                    <h3>
+                        <i class="fa-solid fa-mosque"></i>
+                        Recent Masjid Registrations
+                    </h3>
+
+                    <span>View All →</span>
+
+                </div>
+
+
+                <table>
+
+                    <tr>
+                        <th>Masjid Name</th>
+                        <th>Location</th>
+                        <th>Status</th>
+                        <th>Date</th>
+                    </tr>
+
+                    <tr>
+                        <td>Noor ul Islam Masjid</td>
+                        <td>G-7, Islamabad</td>
+                        <td>
+                            <span class="pending">Pending</span>
+                        </td>
+                        <td>Nov 20, 2026</td>
+                    </tr>
+
+                    <tr>
+                        <td>Al-Falah Masjid</td>
+                        <td>F-8, Islamabad</td>
+                        <td>
+                            <span class="approved">Approved</span>
+                        </td>
+                        <td>Nov 19, 2026</td>
+                    </tr>
+
+                    <tr>
+                        <td>Peace Mosque</td>
+                        <td>I-9, Islamabad</td>
+                        <td>
+                            <span class="approved">Approved</span>
+                        </td>
+                        <td>Nov 18, 2026</td>
+                    </tr>
+
+                </table>
+
+            </div>
+
+
+            <!-- UPCOMING EVENTS -->
+
+            <div class="upcoming-events">
+
+                <div class="section-heading">
+
+                    <h3>
+                        <i class="fa-solid fa-calendar-days"></i>
+                        Upcoming Events
+                    </h3>
+
+                    <span>View All →</span>
+
+                </div>
+
+
+                <div class="event-details">
+
+                    <div class="event-image"></div>
+
+
+                    <div class="event-info">
+
+                        <h3>Mehfil-e-Naat</h3>
+
+                        <p>
+                            <i class="fa-solid fa-calendar"></i>
+                            Nov 28, 2026 | 6:00 PM
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-location-dot"></i>
+                            Grand Mosque, F-8
+                        </p>
+
+                        <button>Register Now</button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- SECOND BOTTOM ROW -->
+
+        <div class="dashboard-second-row">
+
+
+            <!-- DONATION OVERVIEW -->
+
+            <div class="donation-overview">
+
+                <div class="section-heading">
+
+                    <h3>
+                        <i class="fa-solid fa-heart"></i>
+                        Donation Overview
+                    </h3>
+
+                    <span>View Report →</span>
+
+                </div>
+
+
+                <div class="donation-content">
+
+                    <div class="donation-circle">
+                        63%
+                    </div>
+
+
+                    <div class="donation-info">
+
+                        <p>This Month</p>
+
+                        <h2>Rs. 125,000</h2>
+
+                        <p>Target: Rs. 200,000</p>
+
+
+                        <div class="progress">
+
+                            <div class="progress-fill"></div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONSTRUCTION PROJECT -->
+
+            <div class="construction">
+
+                <div class="section-heading">
+
+                    <h3>
+                        <i class="fa-solid fa-tower-crane"></i>
+                        Masjid Construction
+                    </h3>
+
+                    <span>View All →</span>
+
+                </div>
+
+
+                <div class="construction-info">
+
+                    <div class="construction-image"></div>
+
+
+                    <div>
+
+                        <h3>Model Mosque Project</h3>
+
+                        <p>Progress: 70%</p>
+
+
+                        <div class="progress">
+
+                            <div class="construction-fill"></div>
+
+                        </div>
+
+                        <p>Target Date: Dec 2026</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- QUICK ACTIONS -->
+
+            <div class="quick-actions">
+
+                <div class="section-heading">
+
+                    <h3>
+                        <i class="fa-solid fa-bolt"></i>
+                        Quick Actions
+                    </h3>
+
+                </div>
+
+
+                <div class="action-grid">
+
+                    <button>
+                        <i class="fa-solid fa-mosque"></i>
+                        Add Masjid
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-calendar-plus"></i>
+                        Create Event
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-chart-column"></i>
+                        View Reports
+                    </button>
+
+                    <button>
+                        <i class="fa-solid fa-users"></i>
+                        Manage Users
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            © 2026 City-Wide Masjid Management System
+            | Serving Our Community
+
+        </footer>
+
+
+    </div>
+
+
+
+
+
+
+</body>
+
+</html>

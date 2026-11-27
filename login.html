@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign-in</title>
+    <link rel="stylesheet" href="Style.css">
+
+</head>
+
+<body> 
+   
+    <div class="left-side-image-in-login">
+        <div class="left-side-center-div-in-login">
+
+            <h1>
+                Welcome! 
+                <br>
+                خوش آمدید
+            </h1>
+            <p class="arabic-text" dir="rtl">
+             بِالْمَسَاجِدِ نَرْتَقِي، وَبِالْخَيْرِ نَلْتَقِي
+            </p>
+            <h3>
+               Through mosques we rise, through goodness we unite.
+            </h3>
+
+        </div>
+
+    </div>
+ 
+    <div class="right-side-div-in-login">
+        <div class="right-side-inner-box-in-login" >
+
+            <h1>Sign In</h1>
+            <label for="email">Email Address</label>
+             <input type="email" id="reg-email" name="email" placeholder="example@email.com">
+               
+            <label for="password">Password:</label>
+            <input type="password" name="password" id="password" placeholder="Enter your password">
+            <div class="remember-forgot">
+                <div>
+                    <input type="checkbox" id="remember">
+                    <label for="remember">Remember Me</label>
+                </div>
+                <a href="forgotPassword.html" class="forgot-link">
+                    Forgot Password?
+                </a>
+
+            </div>
+
+            <button class="login-button" type="submit" onclick="return login()">Sign In</button>
+         <br><br>
+            <a href="adminLogin.html" class="forgot-link" style="font-size: 15px;">
+                   Login as an Admin
+                </a>
+                <br><br>
+            <p class="signup-text">
+                Don't have an account?
+            </p>
+            <a href="signup.html">
+                <button class="signup-button">Sign Up</button>
+            </a>
+            
+        </div>
+         
+    </div>
+   
+    <script src="Sciript.js"></script>
+</body>
+  
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
